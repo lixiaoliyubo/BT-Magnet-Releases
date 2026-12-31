@@ -8,13 +8,13 @@
 
 ## 下载
 
-当前版本：**v1.5.5**，下载见 [Releases](https://github.com/lixiaoliyubo/BT-Magnet-Releases/releases) 页面（仅保留最新版本）。
+当前版本：**v1.5.6**，下载见 [Releases](https://github.com/lixiaoliyubo/BT-Magnet-Releases/releases) 页面（仅保留最新版本）。
 
 | 平台 | 安装包（推荐） | 裸可执行文件 |
 |---|---|---|
-| Windows | [`BT-Magnet-Setup-1.5.5.exe`](https://github.com/lixiaoliyubo/BT-Magnet-Releases/releases/download/v1.5.5/BT-Magnet-Setup-1.5.5.exe)（Inno Setup 安装器） | [`bt-magnet-windows-x64.exe`](https://github.com/lixiaoliyubo/BT-Magnet-Releases/releases/download/v1.5.5/bt-magnet-windows-x64.exe) |
-| Linux（Debian / Ubuntu） | [`bt-magnet_1.5.5_amd64.deb`](https://github.com/lixiaoliyubo/BT-Magnet-Releases/releases/download/v1.5.5/bt-magnet_1.5.5_amd64.deb) | [`bt-magnet-linux-x64`](https://github.com/lixiaoliyubo/BT-Magnet-Releases/releases/download/v1.5.5/bt-magnet-linux-x64) |
-| macOS | [`BT-Magnet-1.5.5.dmg`](https://github.com/lixiaoliyubo/BT-Magnet-Releases/releases/download/v1.5.5/BT-Magnet-1.5.5.dmg)（内含 `BT磁力下载.app` 与「应用程序」快捷方式） | [`bt-magnet-macos`](https://github.com/lixiaoliyubo/BT-Magnet-Releases/releases/download/v1.5.5/bt-magnet-macos) |
+| Windows | [`BT-Magnet-Setup-1.5.6.exe`](https://github.com/lixiaoliyubo/BT-Magnet-Releases/releases/download/v1.5.6/BT-Magnet-Setup-1.5.6.exe)（Inno Setup 安装器） | [`bt-magnet-windows-x64.exe`](https://github.com/lixiaoliyubo/BT-Magnet-Releases/releases/download/v1.5.6/bt-magnet-windows-x64.exe) |
+| Linux（Debian / Ubuntu） | [`bt-magnet_1.5.6_amd64.deb`](https://github.com/lixiaoliyubo/BT-Magnet-Releases/releases/download/v1.5.6/bt-magnet_1.5.6_amd64.deb) | [`bt-magnet-linux-x64`](https://github.com/lixiaoliyubo/BT-Magnet-Releases/releases/download/v1.5.6/bt-magnet-linux-x64) |
+| macOS | [`BT-Magnet-1.5.6.dmg`](https://github.com/lixiaoliyubo/BT-Magnet-Releases/releases/download/v1.5.6/BT-Magnet-1.5.6.dmg)（内含 `BT磁力下载.app` 与「应用程序」快捷方式） | [`bt-magnet-macos`](https://github.com/lixiaoliyubo/BT-Magnet-Releases/releases/download/v1.5.6/bt-magnet-macos) |
 
 ## 功能特性
 
@@ -32,8 +32,8 @@
 
 ## 安装说明
 
-- **Windows 安装器**：运行 `BT-Magnet-Setup-1.5.5.exe`，默认按当前用户安装到 `%LOCALAPPDATA%\Programs\BTMagnet`，创建开始菜单项与可选桌面快捷方式，无需管理员权限；支持静默安装参数 `/SILENT /NORESTART /SUPPRESSMSGBOXES /RELAUNCH=1`（自动更新即用此参数）。
-- **Linux `.deb`**：执行 `sudo apt install ./bt-magnet_1.5.5_amd64.deb`，安装 `/usr/bin/bt-magnet`、桌面菜单项与图标；依赖 `libc6 (>= 2.35)`、`libxkbcommon0`、`libxkbcommon-x11-0`、`libfontconfig1`、`libx11-6`、`libxcursor1`、`libxrandr2`、`libxi6`、`libgl1`、`libegl1`。裸二进制 `bt-magnet-linux-x64` 同样只依赖上述系统库。
+- **Windows 安装器**：运行 `BT-Magnet-Setup-1.5.6.exe`，默认按当前用户安装到 `%LOCALAPPDATA%\Programs\BTMagnet`，创建开始菜单项与可选桌面快捷方式，无需管理员权限；支持静默安装参数 `/SILENT /NORESTART /SUPPRESSMSGBOXES /RELAUNCH=1`（自动更新即用此参数）。
+- **Linux `.deb`**：执行 `sudo apt install ./bt-magnet_1.5.6_amd64.deb`，安装 `/usr/bin/bt-magnet`、桌面菜单项与图标；依赖 `libc6 (>= 2.35)`、`libxkbcommon0`、`libxkbcommon-x11-0`、`libfontconfig1`、`libx11-6`、`libxcursor1`、`libxrandr2`、`libxi6`、`libgl1`、`libegl1`。裸二进制 `bt-magnet-linux-x64` 同样只依赖上述系统库。
 - **macOS `.dmg`**：打开后把 `BT磁力下载.app` 拖入「应用程序」即可；应用未做 Apple 公证（notarization），首次打开需右键选择「打开」或在「系统设置 → 隐私与安全性」中允许。
 - 裸可执行文件单文件即可运行，无需安装运行库或 WebView2。
 - 本地数据目录：
